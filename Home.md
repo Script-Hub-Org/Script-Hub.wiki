@@ -1,4 +1,4 @@
-# Script Hub
+# [Script Hub](https://script.hub)
 
 [https://github.com/Script-Hub-Org/Script-Hub](https://github.com/Script-Hub-Org/Script-Hub)
 
