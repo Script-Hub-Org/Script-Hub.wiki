@@ -1,0 +1,35 @@
+🆕 [Script Hub](https://github.com/Script-Hub-Org/Script-Hub) 已支持此工具 先可一键导入 Surge(其实是自动下载为可用本工具更新的本地模块)
+
+<img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/5028eab2-1d03-4399-931c-cdb9017d334a">
+
+# 安装
+
+自行安装 Scriptable 并导入 [https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool.js](https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool.js)
+
+名称必须为 `SurgeModuleTool`
+
+<img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/77ffaf81-c308-4b01-92b6-1f50a23d9363">
+
+# 使用
+
+模块文件中必须存在 `#SUBSCRIBED https://foo.com/bar.sgmodule`
+
+▎如何把模块接入自动更新:
+
+新建本地模块或在已有本地模块中加入类似这样结构的部分:
+
+`#SUBSCRIBED https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rewrite/Surge/SafeRedirect/SafeRedirect.sgmodule`
+
+▎如何使用:
+
+① 点击三个点进去编辑模式
+
+② 点击右下角的执行
+
+③ 四种方式:
+• 更新全部: 选择 iCloud/Surge 里你放模块的文件夹
+• 更新单个文件: 选择某个模块文件进行更新
+• 从链接下载: 输入名字和链接下载模块到指定目录
+• URL Scheme 调用: `scriptable:///run/SurgeModuleTool?url=&name=`
+
+看控制台日志
