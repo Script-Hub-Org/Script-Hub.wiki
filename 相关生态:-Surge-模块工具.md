@@ -1,8 +1,16 @@
 🆕 [Script Hub](https://github.com/Script-Hub-Org/Script-Hub) 已支持此工具 先可一键导入 Surge(其实是自动下载为可用本工具更新的本地模块)
 
+<details>
+<summary>预览</summary>
+
 <img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/5028eab2-1d03-4399-931c-cdb9017d334a">
 
+</details>
+
+
 <details>
+
+
 <summary>视频演示</summary>
 
 https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/36b88711-0a20-4ba4-8b03-dd339fc8d671
@@ -29,6 +37,14 @@ https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/36b88711-0a20-4ba4-8
 `#SUBSCRIBED https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rewrite/Surge/SafeRedirect/SafeRedirect.sgmodule`
 
 ▎如何使用:
+
+
+
+Scriptable 内使用界面预览
+
+<img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/379c0ea1-29c1-4611-92e7-6eece0cfefdc">
+
+
 
 ① 点击三个点进去编辑模式
 
