@@ -51,9 +51,13 @@ Scriptable 内使用界面预览
 ② 点击右下角的执行
 
 ③ 四种方式:
+
 • 更新全部: 选择 iCloud/Surge 里你放模块的文件夹
+
 • 更新单个文件: 选择某个模块文件进行更新
+
 • 从链接下载: 输入名字和链接下载模块到指定目录
+
 • URL Scheme 调用: `scriptable:///run/SurgeModuleTool?url=&name=`
 
 看控制台日志
