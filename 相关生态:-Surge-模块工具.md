@@ -64,3 +64,14 @@ Scriptable 内使用界面预览
 • URL Scheme 调用: `scriptable:///run/SurgeModuleTool?url=&name=`
 
 看控制台日志
+
+<details>
+
+
+<summary>原理</summary>
+
+读取文件里的链接
+
+获取链接内容 把链接和一些更新信息再写入文件
+
+</details>
