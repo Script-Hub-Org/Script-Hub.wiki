@@ -13,7 +13,10 @@
 
 <summary>视频演示</summary>
 
-https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/36b88711-0a20-4ba4-8b03-dd339fc8d671
+
+https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/b955c44b-c6b1-493d-8144-22182f823c85
+
+
 
 </details>
 
