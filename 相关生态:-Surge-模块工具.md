@@ -2,6 +2,8 @@
 
 <img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/5028eab2-1d03-4399-931c-cdb9017d334a">
 
+▎视频演示:
+
 https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/36b88711-0a20-4ba4-8b03-dd339fc8d671
 
 # 安装
