@@ -37,7 +37,13 @@ https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/b955c44b-c6b1-493d-8
 
 新建本地模块或在已有本地模块中加入类似这样结构的部分:
 
-`#SUBSCRIBED https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rewrite/Surge/SafeRedirect/SafeRedirect.sgmodule`
+`#SUBSCRIBED https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.surge.sgmodule`
+
+例如: 你之前安装了一个 BoxJs 的本地模块
+
+你想接入本工具 那就打开它 加入一行 `#SUBSCRIBED https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.surge.sgmodule`
+
+或者使用本工具的 `从链接下载` 功能, 输入链接, 本工具将自动创建本地模块.
 
 ▎如何使用:
 
