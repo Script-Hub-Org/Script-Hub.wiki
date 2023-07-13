@@ -51,7 +51,9 @@ https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/b955c44b-c6b1-493d-8
 
 Scriptable 内使用界面预览
 
-<img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/379c0ea1-29c1-4611-92e7-6eece0cfefdc">
+<img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/3a0fa35c-c286-48fa-9aae-4f3e998d950e">
+<img width="320" alt="image" src="https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/2e804836-2985-48de-9e14-212612837ed6">
+
 
 
 
