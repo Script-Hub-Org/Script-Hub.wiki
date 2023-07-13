@@ -1,4 +1,4 @@
-🆕 [Script Hub](https://github.com/Script-Hub-Org/Script-Hub) 已支持此工具 先可一键导入 Surge(其实是自动下载为可用本工具更新的本地模块)
+🆕 [Script Hub](https://github.com/Script-Hub-Org/Script-Hub) 已支持此工具 现可一键导入 Surge(其实是自动下载为可用本工具更新的本地模块)
 
 <details>
 <summary>预览</summary>
