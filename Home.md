@@ -44,6 +44,8 @@ Advanced Script Converter for QX, Loon, Surge, Stash, Egern, LanceX and Shadowro
 
 ## 文档
 
+> 以 Wiki Pages 为准，此页面不定时更新
+
 [安装](https://github.com/Script-Hub-Org/Script-Hub/wiki/%E5%AE%89%E8%A3%85)
 
 [使用](https://github.com/Script-Hub-Org/Script-Hub/wiki/%E4%BD%BF%E7%94%A8)
