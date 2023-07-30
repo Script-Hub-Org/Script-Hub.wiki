@@ -1,6 +1,34 @@
 # [Script Hub](https://script.hub)
 
+## 社群
+
+👏🏻 欢迎加入社群进行交流讨论
+
+👥 群组 [张佩服(群组)](https://t.me/zhangpeifu) & [折腾啥(群组)](https://t.me/zhetengsha_group)
+
+📢 频道 [张佩服(频道)](https://t.me/h5683577) & [折腾啥(频道)](https://t.me/zhetengsha)
+
+## 简介
+
+• 支持将 QX 重写解析至 Surge Shadowrocket Loon Stash
+
+• 支持将 Surge 模块解析至 Loon Stash
+
+• 支持将 Loon 插件解析至 Surge Shadowrocket Stash
+
+• 支持 QX & Surge & Loon & Shadowrocket & Clash 规则集解析，适用 app: Surge Shadowrocket Stash Loon (注：不支持 域名集 IP-CIDR 集)
+
+• 支持 将 QX 脚本转换成 Surge 脚本(兼容)
+
+• 支持一键导入 Shadowrocket / Loon / Stash
+
+• 相关生态: [Surge 模块工具](https://github.com/Script-Hub-Org/Script-Hub/wiki/%E7%9B%B8%E5%85%B3%E7%94%9F%E6%80%81:-Surge-%E6%A8%A1%E5%9D%97%E5%B7%A5%E5%85%B7) 支持一键导入 Surge
+
+## 仓库
+
 [https://github.com/Script-Hub-Org/Script-Hub](https://github.com/Script-Hub-Org/Script-Hub)
+
+## 文档
 
 [安装](https://github.com/Script-Hub-Org/Script-Hub/wiki/%E5%AE%89%E8%A3%85)
 
