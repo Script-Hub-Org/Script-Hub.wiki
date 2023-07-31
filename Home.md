@@ -60,6 +60,8 @@ Advanced Script Converter for QX, Loon, Surge, Stash, Egern, LanceX and Shadowro
 
 [相关生态: Surge 模块工具](https://github.com/Script-Hub-Org/Script-Hub/wiki/%E7%9B%B8%E5%85%B3%E7%94%9F%E6%80%81:-Surge-%E6%A8%A1%E5%9D%97%E5%B7%A5%E5%85%B7)
 
+[🆕 全服务器部署版(测试中)](https://github.com/Script-Hub-Org/Script-Hub/wiki/%E5%85%A8%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%89%88(%E6%B5%8B%E8%AF%95%E4%B8%AD))
+
 🔗 友情链接
 
 - [Repcz/Open-Proflies Wiki](https://github.com/Repcz/Open-Proflies/wiki/Script-Hub) 比我们写得详细 😄
