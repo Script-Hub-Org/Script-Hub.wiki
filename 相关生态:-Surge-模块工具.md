@@ -23,7 +23,9 @@ https://github.com/Script-Hub-Org/Script-Hub/assets/1210282/b955c44b-c6b1-493d-8
 
 # 安装
 
-自行安装 Scriptable 并导入 [https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool.js](https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool.js)
+自行安装 `Scriptable` 并导入 [https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool.js](https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool.js)
+
+> 如何导入请自行搜索(复制粘贴也好, 把文件存到 iCloud 也好...请勿疯狂提问)
 
 名称必须为 `SurgeModuleTool`
 
