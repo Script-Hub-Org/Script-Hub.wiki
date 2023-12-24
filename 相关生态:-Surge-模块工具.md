@@ -73,6 +73,8 @@ Scriptable 内使用界面预览
 
 • URL Scheme 调用: `scriptable:///run/SurgeModuleTool?url=&name=`
 
+④ 若发现 Surge 里还是旧的模块内容, 关闭代理, 杀掉 Surge 后台, 重新打开.
+
 看控制台日志
 
 <details>
