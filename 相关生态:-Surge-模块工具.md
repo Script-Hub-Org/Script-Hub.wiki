@@ -1,4 +1,6 @@
-🆕 [Script Hub](https://github.com/Script-Hub-Org/Script-Hub) 已支持此工具 现可一键导入 Surge(其实是自动下载为可用本工具更新的本地模块)
+[Script Hub](https://github.com/Script-Hub-Org/Script-Hub) 已支持此工具 现可一键导入 Surge(其实是自动下载为可用本工具更新的本地模块)
+
+🆕 macOS 上可使用 Node.js 版的 [https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool_macOS.js](https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/SurgeModuleTool_macOS.js) 批量更新(暂未实现新建)
 
 <details>
 <summary>预览</summary>
