@@ -21,7 +21,7 @@
 4. **[复制内容](https://github.com/user-attachments/assets/5245c900-cc5e-432b-95d7-3eb3aca3b001)**  ➜  提取并复制转化后的配置
 5. **[快捷分组](https://github.com/user-attachments/assets/b915bf40-7e1b-4574-8673-55c096c38dcf)**  ➜  更改Script Hub生成的链接的分组(可多个)
 6. **[本地更新](https://github.com/user-attachments/assets/343c829e-c152-465b-9f29-9ee01b2de489)**  ➜  复制Script Hub链接后运行将快捷更新此模块的本地配置(可自动选择不同的目标文件夹)
-7. **快捷存储**  ➜  复制已修改尾缀的链接(修改格式为『原链接➕·➕Surge快捷符』)运行后生成Surge本地模块(此条需提前添加另一个[模块](https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule))
+7. **[快捷存储](https://github.com/user-attachments/assets/5e59e027-65dc-4759-8ad4-a1f1f35ffaa0)**  ➜  复制已修改尾缀的链接(修改格式为『原链接➕·➕Surge快捷符』)运行后生成Surge本地模块(此条需提前添加另一个[模块](https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule))
 8. **[网页旧版](https://github.com/user-attachments/assets/3c330b1b-d10b-479f-8486-9fdb9f4acf8c)**  ➜  网页端查看未转化的配置
 9. **[网页新版](https://github.com/user-attachments/assets/e8010dfd-0ecd-4276-9f34-c743c0050d09)**  ➜  网页端查看转化后的配置
 10. **[文本修改](https://github.com/user-attachments/assets/4d2fb0e1-e0d9-49b4-8496-0490c151c79b)**  ➜  提取并复制已转化后的内容到Runestone内操作
