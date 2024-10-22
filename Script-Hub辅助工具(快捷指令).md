@@ -7,7 +7,7 @@
 
 ### 🛠 简要说明：
 
-此为Script Hub辅助工具，旨在简化Script Hub操作流程，使用前请确保Script Hub已经正确 [安装](https://github.com/Script-Hub-Org/Script-Hub/wiki/安装) 且可以正常使用  ，用户只需要复制链接然后点击此快捷指令或者在共享列表点击，会根据检测到的链接给出不同的反馈，以下为11个使用场景（非同时出现,点击下方链接可以跳转对应功能的演示视频)
+此为Script Hub辅助工具，旨在简化Script Hub操作流程，使用前请确保Script Hub已经正确 [安装](https://github.com/Script-Hub-Org/Script-Hub/wiki/安装) 且可以正常使用  ，用户只需要复制链接然后点击此快捷指令或者在共享列表点击，会根据检测到的链接给出不同的反馈，以下为11个使用场景（非同时出现,点击下方链接可以跳转对应功能的**演示视频**)
 
 **1️⃣当复制内容没被Script Hub转化过👇🏻**
 
