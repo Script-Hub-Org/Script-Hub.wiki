@@ -11,20 +11,20 @@
 
 **1️⃣当复制内容没被Script Hub转化过👇🏻**
 
-1. **[直接跳转](https://github.com/user-attachments/assets/ac55f2dc-6bc8-4986-87ba-23724147b9cb)**  ➜  跳转网页内编辑界面
+1. **[直接跳转](https://github.com/user-attachments/assets/99a0f02c-48b2-4190-bb62-0a302458587a)**  ➜  跳转网页内编辑界面
  
 **2️⃣当复制内容已经被Script Hub转化过👇🏻**
 
-1. **二次修改**  ➜  将已经编辑后的内容代入SH可直接在原作者的基础上二次修改
-2. **导入代理**  ➜  导入由Script Hub生成的链接到你设置的默认代理工具
-3. **提取原链**  ➜  提取并复制未转化的链接
-4. **复制内容**  ➜  提取并复制转化后的配置
-5. **快捷分组**  ➜  更改Script Hub生成的链接的分组(可多个)
+1. **[二次修改](https://github.com/user-attachments/assets/c1da7927-e3a0-4471-91ca-e95f457d3821)**  ➜  将已经编辑后的内容代入SH可直接在原作者的基础上二次修改
+2. **[导入代理](https://github.com/user-attachments/assets/06c8febc-e1ff-4c42-9b66-4de598f3aea5)**  ➜  导入由Script Hub生成的链接到你设置的默认代理工具
+3. **[提取原链](https://github.com/user-attachments/assets/4b344191-552c-43bd-a23a-1f367c8e3ddc)**  ➜  提取并复制未转化的链接
+4. **[复制内容](https://github.com/user-attachments/assets/5245c900-cc5e-432b-95d7-3eb3aca3b001)**  ➜  提取并复制转化后的配置
+5. **[快捷分组](https://github.com/user-attachments/assets/b915bf40-7e1b-4574-8673-55c096c38dcf)**  ➜  更改Script Hub生成的链接的分组(可多个)
 6. **[本地更新](https://github.com/user-attachments/assets/343c829e-c152-465b-9f29-9ee01b2de489)**  ➜  复制Script Hub链接后运行将快捷更新此模块的本地配置(可自动选择不同的目标文件夹)
 7. **快捷存储**  ➜  复制已修改尾缀的链接(修改格式为『原链接➕·➕Surge快捷符』)运行后生成Surge本地模块(此条需提前添加另一个[模块](https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule))
-8. **网页旧版**  ➜  网页端查看未转化的配置
-9. **网页新版**  ➜  网页端查看转化后的配置
-10. **文本修改**  ➜  提取并复制已转化后的内容到Runestone内操作
+8. **[网页旧版](https://github.com/user-attachments/assets/3c330b1b-d10b-479f-8486-9fdb9f4acf8c)**  ➜  网页端查看未转化的配置
+9. **[网页新版](https://github.com/user-attachments/assets/e8010dfd-0ecd-4276-9f34-c743c0050d09)**  ➜  网页端查看转化后的配置
+10. **[文本修改](https://github.com/user-attachments/assets/4d2fb0e1-e0d9-49b4-8496-0490c151c79b)**  ➜  提取并复制已转化后的内容到Runestone内操作
 
 #### 注:
 1. 未转化链接指https://raw.githubusercontent、https://gist.githubusercontent、https://github 或者 https://quantumult.app/x/open-app/add-resource开头的链接
