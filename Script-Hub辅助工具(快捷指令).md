@@ -1,5 +1,5 @@
 
-❓[ScriptHub使用引导][https://wx.st/waqu0]
+❓[Script Hub使用引导](https://wx.st/waqu0)
 
 ### 💡 指令版本：   v24.102201
 
