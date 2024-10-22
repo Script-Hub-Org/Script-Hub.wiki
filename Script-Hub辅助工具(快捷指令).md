@@ -3,6 +3,8 @@
 
 ### 💡 版本：   v24.102201
 
+### 🌐 安装： [点击此处](https://t.me/wwwengshare/112)
+
 ### 🛠 介绍：
 
 此为Script Hub辅助工具，旨在简化Script Hub操作流程，使用前请确保Script Hub已经正确安装且可以正常使用  ，用户只需要复制链接然后点击此快捷指令或者在共享列表点击，会根据检测到的链接给出不同的反馈，以下为11个使用场景（非同时出现）
@@ -23,14 +25,14 @@
 8. **网页旧版**  ➜  网页端查看未转化的配置
 9. **网页新版**  ➜  网页端查看转化后的配置
 10. **文本修改**  ➜  提取并复制已转化后的内容到Runestone内操作
-注：
-➀未转化链接指https://raw.githubusercontent、https://gist.githubusercontent、https://github或者https://quantumult.app/x/open-app/add-resource开头的链接
-➁转化后链接指的是http://script.hub/file或者http://script.hub/convert开头的链接
-➂上方第十条用到的模块链接为https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule，请注意模块默认快捷符号为Surge，推荐改成s
-➃其中第6、7两条皆为Surge专属动作
-----------------------------------------
-😍以下几条可提升操作效率
-➀Surge模块内SH订阅链接可以三击全选后整段复制，即保留#SUBSCRIBED 开头
-➁https://github.com/作者/仓库名/blob/main/List/Standby/Telegram.list#L0这种类型的链接可以复制后直接由快捷指令转化，无需转化为raw链接后再操作
-➂部分界面是无需选择来源类型的，可以关注快捷指令通知然后操作
-----------------------------------------
+
+### 注:
+1. 未转化链接指https://raw.githubusercontent、https://gist.githubusercontent、https://github 或者 https://quantumult.app/x/open-app/add-resource开头的链接
+2. 转化后链接指的是 http://script.hub/file 或者 http://script.hub/convert 开头的链接
+3. 上方第十条用到的模块链接为 https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule ，请注意模块默认快捷符号为Surge，推荐改成s
+4. 其中第6、7两条皆为Surge专属动作
+
+### 😍以下几条可提升操作效率:
+1. Surge模块内Script Hub订阅链接可以三击全选后整段复制，即保留#SUBSCRIBED 开头
+2. https://github.com/作者/仓库名/blob/main/List/Standby/Telegram.list#L0 这种类型的链接可以复制后直接由快捷指令转化，无需转化为raw链接后再操作
+3. 部分界面是无需选择来源类型的，可以关注快捷指令通知然后操作
