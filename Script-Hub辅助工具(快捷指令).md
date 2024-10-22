@@ -17,8 +17,8 @@
 2. **导入代理**  ➜  导入由SH生成的链接到你设置的默认代理工具
 3. **提取原链**  ➜  提取并复制未转化的链接
 4. **复制内容**  ➜  提取并复制转化后的配置
-5. **快捷分组**  ➜  更改SH生成的链接的分组(可多个)
-6. **本地更新**  ➜  复制SH链接后运行将快捷更新此模块的本地配置(可自动选择不同的目标文件夹)
+5. **快捷分组**  ➜  更改Script Hub生成的链接的分组(可多个)
+6. **本地更新**  ➜  复制Script Hub链接后运行将快捷更新此模块的本地配置(可自动选择不同的目标文件夹)
 7. **快捷存储**  ➜  复制已修改尾缀的链接(修改格式为『原链接➕·➕Surge快捷符』)运行后生成Surge本地模块(此条需提前添加另一个[模块](https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule))
 8. **网页旧版**  ➜  网页端查看未转化的配置
 9. **网页新版**  ➜  网页端查看转化后的配置
@@ -27,7 +27,7 @@
 ➀未转化链接指https://raw.githubusercontent、https://gist.githubusercontent、https://github或者https://quantumult.app/x/open-app/add-resource开头的链接
 ➁转化后链接指的是http://script.hub/file或者http://script.hub/convert开头的链接
 ➂上方第十条用到的模块链接为https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule，请注意模块默认快捷符号为Surge，推荐改成s
-➃其中第9、10两条皆为Surge专属动作
+➃其中第6、7两条皆为Surge专属动作
 ----------------------------------------
 😍以下几条可提升操作效率
 ➀Surge模块内SH订阅链接可以三击全选后整段复制，即保留#SUBSCRIBED 开头
