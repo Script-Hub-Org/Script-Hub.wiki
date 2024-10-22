@@ -11,7 +11,7 @@
 
 **1️⃣当复制内容没被Script Hub转化过👇🏻**
 
-1. **直接跳转**  ➜  跳转网页内编辑界面
+1. **[直接跳转](https://github.com/user-attachments/assets/ac55f2dc-6bc8-4986-87ba-23724147b9cb)**  ➜  跳转网页内编辑界面
  
 **2️⃣当复制内容已经被Script Hub转化过👇🏻**
 
