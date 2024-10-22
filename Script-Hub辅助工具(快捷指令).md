@@ -20,7 +20,7 @@
 3. **提取原链**  ➜  提取并复制未转化的链接
 4. **复制内容**  ➜  提取并复制转化后的配置
 5. **快捷分组**  ➜  更改Script Hub生成的链接的分组(可多个)
-6. **本地更新**  ➜  复制Script Hub链接后运行将快捷更新此模块的本地配置(可自动选择不同的目标文件夹)
+6. **[本地更新](https://raw.githubusercontent.com/wwwengshare/Media/main/video/本地更新.mp4)**  ➜  复制Script Hub链接后运行将快捷更新此模块的本地配置(可自动选择不同的目标文件夹)
 7. **快捷存储**  ➜  复制已修改尾缀的链接(修改格式为『原链接➕·➕Surge快捷符』)运行后生成Surge本地模块(此条需提前添加另一个[模块](https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule))
 8. **网页旧版**  ➜  网页端查看未转化的配置
 9. **网页新版**  ➜  网页端查看转化后的配置
