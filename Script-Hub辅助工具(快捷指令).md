@@ -30,7 +30,7 @@
 1. 未转化链接指https://raw.githubusercontent、https://gist.githubusercontent、https://github 或者 https://quantumult.app/x/open-app/add-resource或者其他第三方自定义域名(如https://kelee.one)开头的链接
 2. 转化后链接指的是 http://script.hub/file 或者 http://script.hub/convert 开头的链接
 3. 上方第7条用到的模块链接为 https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule ，请注意模块默认快捷符号为Surge，推荐改成s
-4. 其中上方『2️⃣当复制内容已经被Script Hub转化过👇🏻』部分中第6、7两条皆为Surge专属动作
+4. 其中上方第6、7两条皆为Surge专属动作
 
 #### 以下几条可提升操作效率:
 1. Surge模块内Script Hub订阅链接可以三击全选后整段复制，即保留#SUBSCRIBED 开头
