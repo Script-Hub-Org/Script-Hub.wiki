@@ -28,15 +28,15 @@
 9. **[文本修改](https://github.com/user-attachments/assets/4d2fb0e1-e0d9-49b4-8496-0490c151c79b)**  ➜  提取并复制已转化后的内容到Runestone内操作
 
 #### 注:
-1. 未转化链接指https://raw.githubusercontent、https://gist.githubusercontent、https://github、https://quantumult.app/x/open-app/add-resource、https://www.nsloon.com/openloon/import?plugin= 或者其他第三方自定义域名(如https://kelee.one)开头的链接
+1. 未转化链接指https://raw.githubusercontent 、https://gist.githubusercontent 、https://github 、https://quantumult.app/x/open-app/add-resource 、https://www.nsloon.com/openloon/import?plugin= 或者其他第三方自定义域名(如 https://kelee.one )开头的链接
 2. 转化后链接指的是 http://script.hub/file 或者 http://script.hub/convert 开头的链接
 3. 上方『快捷存储』用到的模块链接为 https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Hub.sgmodule ，请注意模块默认快捷符号为Surge，推荐改成s
 4. 其中上方『旧版更新』『快捷存储』两条为Surge专属动作
 
 #### 以下几条可提升操作效率:
 1. Surge模块内Script Hub订阅链接可以三击全选后整段复制，即保留#SUBSCRIBED 开头
-2. https://github.com/作者/仓库名/blob/main/List/Standby/Telegram.list#L0 这种类型的链接可以复制后直接由快捷指令转化，无需转化为raw链接后再操作
-3. 部分链接非常规规则或模块连接如( https://quantumult.app/x/open-app/add-resource、https://www.nsloon.com/openloon/import?plugin= 或者 #SUBSCRIBED http://script.hub )这类开头的链接使用词快捷指令时无需删除开头部分,可直接运行此快捷指令转化
+2. 部分链接非常规规则或模块的链接，如( https://quantumult.app/x/open-app/add-resource 、https://www.nsloon.com/openloon/import?plugin= 或者 #SUBSCRIBED http://script.hub )这类开头的链接，使用此快捷指令时无需删除开头部分，可直接运行此快捷指令操作
+3. https://github.com/作者/仓库名/blob/main/List/Standby/Telegram.list#L0 这种类型的链接可以复制后直接由快捷指令转化，无需转化为raw链接后再操作
 4. 部分界面是无需选择来源类型的，无需选择的时候会有相关通知提示
 
 ### 🔑 使用方法：
