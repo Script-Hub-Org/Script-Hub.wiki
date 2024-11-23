@@ -67,3 +67,9 @@ Advanced Script Converter for QX, Loon, Surge, Stash, Egern, LanceX and Shadowro
 🔗 友情链接
 
 - [Repcz/Open-Proflies Wiki](https://github.com/Repcz/Open-Proflies/wiki/Script-Hub) 比我们写得详细 😄
+
+## 赞助
+
+支持我们的工作
+
+[Patreon](https://www.patreon.com/scripthuborg)
